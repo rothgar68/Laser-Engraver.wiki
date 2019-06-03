@@ -1,5 +1,9 @@
 This laser cutter/engraver was displayed at the Nova Maker Faire 2019 at George Mason University.
 
+![](https://github.com/rothgar68/Laser-Engraver/blob/master/images/20190513_105512_HDR.jpg)
+
+![](https://github.com/rothgar68/Laser-Engraver/blob/master/images/IMG_20190513_105433.jpg)
+
 Here is the information that interested persons requested:
 
 For laser and aluminum extrusion, wheels, bearings, etc.:
